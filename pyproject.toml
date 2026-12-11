@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vaultcli"
+version = "0.1.0"
+description = "A small, local, encrypted password manager for the terminal (scrypt + AES-256-GCM)."
+readme = "README.md"
+authors = [{ name = "8evu", email = "sunpains@proton.me" }]
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["cryptography>=41"]
+keywords = ["password-manager", "encryption", "aes-gcm", "scrypt", "cli", "security"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Security :: Cryptography",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+vaultcli = "vaultcli.cli:main"
+
+[tool.setuptools]
+packages = ["vaultcli"]
